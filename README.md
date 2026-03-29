@@ -4,8 +4,6 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-网易云音乐 NCM 格式解密工具，支持批量解密、右键菜单集成等功能。
-
 ## 功能特点
 
 - 🎵 **批量解密** - 支持同时解密多个NCM文件
